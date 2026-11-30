@@ -1,0 +1,18 @@
+
+USE smartstock;
+
+INSERT INTO produtos (nome, descricao, quantidade, preco)
+VALUES
+('Notebook', 'Notebook para uso profissional', 10, 3500.00),
+('Mouse', 'Mouse óptico USB', 25, 45.90),
+('Teclado', 'Teclado USB padrão ABNT2', 15, 89.90),
+('Monitor', 'Monitor LED 24 polegadas', 8, 799.90),
+('Headset', 'Headset com microfone', 12, 129.90);
+
+INSERT INTO movimentacoes (produto_id, tipo, quantidade)
+VALUES
+(1, 'ENTRADA', 10),
+(2, 'ENTRADA', 25),
+(3, 'ENTRADA', 15),
+(4, 'ENTRADA', 8),
+(5, 'ENTRADA', 12);
