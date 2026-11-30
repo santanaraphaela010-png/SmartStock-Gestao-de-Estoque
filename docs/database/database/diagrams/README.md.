@@ -1,0 +1,16 @@
+# Diagramas – SmartStock
+
+Esta pasta reúne os diagramas utilizados para representar a estrutura e o funcionamento do sistema.
+
+## Diagrama Entidade-Relacionamento (DER)
+
+O banco de dados possui duas entidades principais:
+
+- **Produtos:** armazena os dados dos produtos cadastrados.
+- **Movimentações:** registra as entradas e saídas de produtos.
+
+## Relacionamento
+
+Um produto pode possuir várias movimentações. Cada movimentação pertence a um único produto.
+
+Relacionamento: **Produtos (1) — (N) Movimentações**.
